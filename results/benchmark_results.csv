@@ -1,0 +1,4 @@
+metric,base,finetuned,improvement
+ROUGE-1,0.0077,0.3429,4341.9
+ROUGE-2,0.0,0.2047,inf
+ROUGE-L,0.0077,0.304,3842.4
